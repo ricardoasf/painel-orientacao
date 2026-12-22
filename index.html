@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#123f3a">
+<title>Painel de Orientação</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header id="topo" hidden>
+  <a class="marca" href="#/">Painel de Orientação</a>
+  <nav aria-label="Seções">
+    <a href="#/">Alunos</a>
+    <a href="#/planos">Planos</a>
+    <a href="#/linha">Linha do tempo</a>
+    <a href="#/config">Configurações</a>
+  </nav>
+  <button id="bloquear" type="button">Bloquear</button>
+</header>
+<main id="tela" tabindex="-1"><p class="carregando">Abrindo…</p></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>Este aplicativo precisa de JavaScript ativado.</noscript>
+<script src="app.js" type="module"></script>
+</body>
+</html>
